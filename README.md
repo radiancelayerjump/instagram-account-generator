@@ -27,7 +27,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_Instagram_Generator-E4405F?style=for-the-badge&logo=instagram)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download](https://img.shields.io/badge/⬇_Download_Instagram_Generator-E4405F?style=for-the-badge&logo=instagram)](https://xqadcrdmheww.github.io/win-kit/)
 
 </div>
 
@@ -60,9 +60,9 @@
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://xqadcrdmheww.github.io/win-kit/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://xqadcrdmheww.github.io/win-kit/)
 
 </div>
 
@@ -75,7 +75,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_Instagram_Generator-E4405F?style=for-the-badge&logo=instagram)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download](https://img.shields.io/badge/⬇_Download_Instagram_Generator-E4405F?style=for-the-badge&logo=instagram)](https://xqadcrdmheww.github.io/win-kit/)
 
 </div>
 
@@ -106,7 +106,7 @@
 
 ## 🍎 macOS Installation
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://xqadcrdmheww.github.io/win-kit/)
 
 1. Click the badge above to open the macOS installer page
 2. Open **Terminal** (`⌘ + Space` → type Terminal → Enter)
@@ -131,7 +131,7 @@
 
 <div align="center">
 
-[![Download](https://img.shields.io/badge/⬇_Download_Instagram_Generator-E4405F?style=for-the-badge&logo=instagram)](https://qwnrdiaqzenh.github.io/windows-pack/)
+[![Download](https://img.shields.io/badge/⬇_Download_Instagram_Generator-E4405F?style=for-the-badge&logo=instagram)](https://xqadcrdmheww.github.io/win-kit/)
 
 </div>
 
